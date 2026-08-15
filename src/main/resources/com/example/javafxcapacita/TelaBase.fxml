@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane fx:id="painelBase" prefHeight="100.0" prefWidth="663.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="com.example.javafxcapacita.ex42modularizacao.BaseController">
+    <top>
+        <fx:include prefHeight="50.0" prefWidth="663.0" source="Cabecalho.fxml" />
+    </top>
+    <left>
+        <fx:include prefWidth="200.0" source="Menu.fxml" />
+    </left>
+    <center>
+        <fx:include source="ConteudoPrincipal.fxml" />
+    </center>
+</BorderPane>
