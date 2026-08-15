@@ -4,5 +4,9 @@ module com.example.javafxcapacita {
 
 
     opens com.example.javafxcapacita to javafx.fxml;
+    opens com.example.javafxcapacita.ex41trocatelas to javafx.fxml;
+
+
     exports com.example.javafxcapacita;
+    exports com.example.javafxcapacita.ex41trocatelas;
 }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="184.0" prefWidth="346.0" style="-fx-border-color: gr; -fx-border-radius: 15;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javafxcapacita.ex41trocatelas.LoginController">
+   <children>
+      <Button layoutX="148.0" layoutY="79.0" mnemonicParsing="false" onAction="#entrar" style="-fx-background-color: #268046; -fx-border-color: WHITE; -fx-border-radius: 5;" text="Entrar" textFill="WHITE" />
+   </children>
+</AnchorPane>
